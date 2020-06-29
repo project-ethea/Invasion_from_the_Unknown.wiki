@@ -231,3 +231,90 @@
 
 **Effects:**
 * Attacks: ranged attack added - explosive arrows, 28-1 fire, shrapnel, 6 ammo (non-renewable)
+
+## S21 - Innuendo
+
+### Potion of Deftness
+
+> This magic potion will increase the drinker’s movement points by one, and increase the inflicted base damage of its ranged attacks by one, if applicable.
+
+**Location:** (31, 21)
+
+**Permanent:** yes
+
+**Eligible units:** Any except not living, bats
+
+**Effects:**
+* Movement points: +1
+* Attacks: ranged damage +1
+
+### Potion of Strength
+
+> The drinker’s strength is increased, adding 1 damage point to their melee attacks, and adding 8 points to their total HP.
+
+**Location:** (6, 44)
+
+**Permanent:** yes
+
+**Eligible units:** Any except not living, bats
+
+**Effects:**
+* Hitpoints: +8
+* Attacks: melee damage +1
+
+### Enchanted Longbow of Visual Acuity
+
+> The unit’s ranged attacks are permanently given the Marksman weapon special.
+
+**Location:** (8, 43)
+
+**Permanent:** yes
+
+**Eligible units:** Bone Shooter, Banebow, Elvish Ranger, Elvish Avenger, Aragwaith Strongbow, Aragwaith Greatbow, Aragwaith Slayer
+
+**Effects:**
+* Attacks: ranged marskman weapon special added
+
+### Amulet of the Divine Breeze
+
+> This amulet will grant the bearer arcane power to their ranged attacks, and increases their resistance to arcane damage by 10%.
+
+**Location:** (69, 8)
+
+**Permanent:** yes
+
+**Eligible units:** Any except undead, faeries, bats, not living
+
+**Effects:**
+* Resistances: arcane +10%
+* Attacks: ranged damage type set to arcane
+
+### Glacial Gladius
+
+> While wielding this sword, the unit’s melee attack damage is increased by +1 and deals cold damage. Additionally, the unit’s maximum hitpoints are decreased by 5%.
+
+**Location:** (61, 31)
+
+**Permanent:** yes
+
+**Eligible units:** Elvish Fighter, Elvish Hero, Elvish Champion, Elvish Captain, Elvish Marshal, Aragwaith Strongbow, Aragwaith Slayer, Aragwaith Greatbow, Elvish Archer, Elvish Ranger, Elvish Avenger, Elvish Marksman, Elvish Sharpshooter, Elvish Hunter, Elvish Trapper, Elvish Prowler, Elvish Scout, Elvish Rider, Elvish Outrider
+
+**Effects:**
+* Hitpoints: -5%
+* Attacks: melee damage +1, relabeled to "glacial gladius", type set to cold, slow weapon special added
+
+## S22B - Dark Hive
+
+### Union of Light and Darkness
+
+> This unit wields the ancient power of the Union of Light and Darkness.
+
+**Location:** N/A
+
+**Permanent:** yes
+
+**Eligible units:** Elynia, Mal Keshar
+
+**Effects:**
+* Hitpoints: +20%
+* Attacks: ranged attack added - union, 29-3 arcane, union + magical
