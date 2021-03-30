@@ -41,6 +41,19 @@
 **Effects:**
 * None
 
+### Chest of Gold
+
+> Hey! I just found 30 pieces of gold in this chest!
+
+**Location:** (18, 6)
+
+**Permanent:** yes
+
+**Eligible units:** Any
+
+**Effects:**
+* Gold: +30
+
 ## S5a - Crossfire
 
 ### Ring of Regeneration
